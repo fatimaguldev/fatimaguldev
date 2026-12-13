@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/fatimaguldev/html-projects/main/img.jpg.jpeg" width="170" style="border-radius:50%;" alt="Fatima Gul" />
-
 # Fatima Gul
 
 ### Full Stack Developer • Next.js • Node.js • MongoDB • Web3
@@ -22,12 +18,12 @@
 
 ---
 
-## 👋 About Me
+## About Me
 **Currently:** building Ai-Powered full-stack apps with Next.js, React, Tailwind and MongoDB.
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 ### Core (Frontend + Backend)
 
@@ -58,7 +54,7 @@
 ---
 
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
