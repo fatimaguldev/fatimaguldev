@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="mailto:fatimagul2110@gmail.com">
+<a href="mailto:fatimaguldev@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -77,14 +77,8 @@
 
 </div>
 
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=fatimaguldev&theme=github-dark-blue&hide_border=true&hide_current_streak=true&hide_longest_streak=true"/>
-
-</div>
-
 ---
 
 ## Let's Work Together
 
-Open to freelance and project-based work. Reach me at **fatimagul2110@gmail.com**.
+Open to freelance and project-based work. Reach me at **fatimaguldev@gmail.com**.
