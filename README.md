@@ -4,9 +4,9 @@
 
 # Fatima Gul
 
-### Computer Science Student • Full Stack Developer • Building in Public
+### Full Stack Developer • Next.js • Node.js • MongoDB • Web3
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=900&lines=Building+modern+web+applications.;Learning+every+single+day.;Future+Software+Engineer.;JavaScript+%7C+React+%7C+Node.js+%7C+AI.;Turning+ideas+into+real+products." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=900&lines=Building+reliable+full-stack+web+apps.;Next.js+%7C+React+%7C+Tailwind+%7C+MongoDB.;Clean+code%2C+solid+APIs%2C+edge+cases+handled.;Exploring+Ethereum+%7C+ethers.js+%7C+MetaMask." />
 
 <br>
 
@@ -18,84 +18,59 @@
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
-</a>
-
-<br>
-
-![](https://komarev.com/ghpvc/?username=fatimaguldev&style=for-the-badge&color=8B5CF6)
-
 </div>
 
 ---
 
-Status:
-Learning.
-Building.
-Improving.
-Every day.
+## 👋 About Me
+**Currently:** building Ai-Powered full-stack apps with Next.js, React, Tailwind and MongoDB.
 
+---
 
-# 🧠 Tech Stack
+## 🎯 What I Can Help With
 
-## Languages
+| Area | What I do |
+|------|-----------|
+| **Frontend** | Next.js and React components, Tailwind styling, cleaner structure, reusable code, responsive UI |
+| **Backend** | REST APIs with Node.js, validation, error handling, MongoDB schemas and queries |
+| **Wallet / Web3** | Wallet connection flows with ethers.js and MetaMask, network handling (Sepolia), transaction states and error cases *(actively learning)* |
+| **Quality** | Bug fixing, edge-case handling, code cleanup, production-ready polish |
+| **Workflow** | Git branching, pull/merge requests, clear commits, working in an existing codebase |
+
+---
+
+## 🧠 Tech Stack
+
+### Core (Frontend + Backend)
 
 <p>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,mongodb"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=js,python,c,cpp"/>
+### Languages
 
+<p>
+<img src="https://skillicons.dev/icons?i=js,html,css,python,c,cpp"/>
+</p>
+
+### Web3
+
+<p>
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
+<img src="https://img.shields.io/badge/ethers.js-2535A0?style=for-the-badge&logo=ethereum&logoColor=white"/>
+<img src="https://img.shields.io/badge/MetaMask-F6851B?style=for-the-badge&logo=metamask&logoColor=white"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,vite"/>
 </p>
 
 ---
 
-## Frontend
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,nextjs"/>
-
-</p>
-
----
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-
-</p>
-
----
-
-## Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
-
-</p>
-
----
-
-## Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman"/>
-
-</p>
-
-# 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -111,4 +86,8 @@ Every day.
 
 </div>
 
+---
 
+## 📫 Let's Work Together
+
+Open to freelance and project-based work. Reach me at **fatimagul2110@gmail.com**.
