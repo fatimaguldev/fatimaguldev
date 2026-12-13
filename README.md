@@ -27,18 +27,6 @@
 
 ---
 
-## 🎯 What I Can Help With
-
-| Area | What I do |
-|------|-----------|
-| **Frontend** | Next.js and React components, Tailwind styling, cleaner structure, reusable code, responsive UI |
-| **Backend** | REST APIs with Node.js, validation, error handling, MongoDB schemas and queries |
-| **Wallet / Web3** | Wallet connection flows with ethers.js and MetaMask, network handling (Sepolia), transaction states and error cases *(actively learning)* |
-| **Quality** | Bug fixing, edge-case handling, code cleanup, production-ready polish |
-| **Workflow** | Git branching, pull/merge requests, clear commits, working in an existing codebase |
-
----
-
 ## 🧠 Tech Stack
 
 ### Core (Frontend + Backend)
