@@ -69,16 +69,6 @@
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img width="100%" src="https://ghchart.rshah.org/22c55e/fatimaguldev" alt="GitHub contribution graph"/>
-
-</div>
-
----
-
 ## Let's Work Together
 
 Open to freelance and project-based work. Reach me at **fatimaguldev@gmail.com**.
